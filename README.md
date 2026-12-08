@@ -1,4 +1,4 @@
-ascqr
+## ascqr
 
 `ascqr` fits random-forest prediction intervals for numeric regression. Its default, Adaptive Shrinkage Conformalized Quantile Regression (AS-CQR), selects a shrinkage weight on proper-training data and applies split conformal calibration on a separate sample. The package also implements five comparison methods from the accompanying course project.
 
