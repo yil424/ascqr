@@ -1,16 +1,14 @@
-# ascqr
+ascqr
 
 `ascqr` fits random-forest prediction intervals for numeric regression. Its default, Adaptive Shrinkage Conformalized Quantile Regression (AS-CQR), selects a shrinkage weight on proper-training data and applies split conformal calibration on a separate sample. The package also implements five comparison methods from the accompanying course project.
 
 ## Installation
 
-Version `0.1.0` supports Python 3.12. Install from this directory after creating or activating a Python 3.12 virtual environment.
+Use Python 3.12 and Git. Install directly from the public GitHub repository.
 
 ```sh
-python -m pip install -e .
+python -m pip install git+https://github.com/yil424/ascqr.git
 ```
-
-Add `.[plotting]` for Matplotlib or `.[development]` for the test and release tools. A local wheel can also be installed with `python -m pip install dist/ascqr-0.1.0-py3-none-any.whl`. Installation by package name on PyPI is a future release step.
 
 ## Quick start
 
